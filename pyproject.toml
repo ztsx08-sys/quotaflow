@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quotaflow"
+version = "0.1.0"
+description = "Daily-quota-aware router for free-tier LLM APIs: budgets, failover, usage ledger. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["llm", "router", "free-tier", "quota", "failover", "openai-compatible"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+quotaflow = "quotaflow.cli:main"
+
+[tool.setuptools]
+packages = ["quotaflow"]
